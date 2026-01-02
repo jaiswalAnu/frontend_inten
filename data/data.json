@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Data Science",
+    "description": "Learn data analysis and machine learning."
+  },
+  {
+    "title": "Frontend Development",
+    "description": "Master HTML, CSS and JavaScript."
+  },
+  {
+    "title": "Backend Development",
+    "description": "Node.js, Express and MongoDB."
+  }
+]
