@@ -1,0 +1,1 @@
+This repository contains my Frontend Intern assignment submission, including webpage development from a Figma design using HTML, CSS, and JavaScript, and implementation of dynamic functionality using provided JSON data. It demonstrates design accuracy, logical execution, and strong understanding of frontend fundamentals and documentation.
